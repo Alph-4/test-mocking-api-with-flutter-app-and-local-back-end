@@ -1,0 +1,76 @@
+{
+  "todos": [
+    {
+      "_id": "a1cd70a03e1d35555013915e",
+      "title": "flutter",
+      "description": "new task 2",
+      "isDone": true,
+      "createdAt": "2026-12-04T17:23:48.219Z",
+      "updatedAt": "2026-12-04T17:30:24.085Z",
+      "__v": 0
+    },
+    {
+      "_id": "9e2051bec39e0a8649c0fc21",
+      "title": "flutter",
+      "description": "new task",
+      "isDone": true,
+      "createdAt": "2026-12-04T17:23:44.842Z",
+      "updatedAt": "2026-12-04T17:30:20.843Z",
+      "__v": 0
+    },
+    {
+      "_id": "8039432fed7afc85ded873db",
+      "title": "bip bip",
+      "description": "",
+      "isDone": false,
+      "createdAt": "2026-12-04T16:40:06.352Z",
+      "updatedAt": "2026-12-04T17:30:28.710Z",
+      "__v": 0
+    },
+    {
+      "_id": "d3bf9482f224055ddf3dbb97",
+      "title": "blop blop",
+      "description": "blop",
+      "isDone": false,
+      "createdAt": "2026-12-04T16:39:36.142Z",
+      "updatedAt": "2026-12-04T17:30:28.416Z",
+      "__v": 0
+    },
+    {
+      "_id": "447729fce7a10d44ddc87f4d",
+      "title": "Nouveau",
+      "description": "im new task",
+      "isDone": false,
+      "createdAt": "2026-12-04T16:38:37.357Z",
+      "updatedAt": "2026-12-04T17:30:28.193Z",
+      "__v": 0
+    },
+    {
+      "_id": "10ca92ce2fd99d4cd724e3f8",
+      "title": "Creation flutter edited",
+      "description": "my first todo task",
+      "isDone": false,
+      "createdAt": "2026-12-04T16:33:56.953Z",
+      "updatedAt": "2026-12-04T17:30:27.872Z",
+      "__v": 0
+    },
+    {
+      "_id": "de131c32427c4cbbe61eca31",
+      "title": "Test depuis PowerShell",
+      "description": "Verifier POST",
+      "isDone": false,
+      "createdAt": "2026-12-04T15:41:22.596Z",
+      "updatedAt": "2026-12-04T17:30:27.607Z",
+      "__v": 0
+    },
+    {
+      "_id": "bb9dff059018d6bd9a7e86f3",
+      "title": "Test depuis PowerShell",
+      "description": "Verifier POST",
+      "isDone": true,
+      "createdAt": "2026-12-04T15:41:18.481Z",
+      "updatedAt": "2026-12-04T17:30:26.749Z",
+      "__v": 0
+    }
+  ]
+}
