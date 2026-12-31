@@ -1,17 +1,22 @@
-# todo_app
+# Todo App — Flutter
 
-A new Flutter project.
+Flutter application for the **Todo List — Flutter + Mock API** project.
 
-## Getting Started
+Complete setup instructions, backend documentation, and API endpoints are available in the [main README](../../README.md).
 
-This project is a starting point for a Flutter application.
+## Quick Start
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The application uses the local API `http://localhost:3000/api/v1` by default.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Commands
+
+```bash
+flutter analyze
+flutter test
+flutter build windows --debug
+```
